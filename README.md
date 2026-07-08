@@ -1,126 +1,111 @@
-### 🖐Hei,there
+### 👋 Hey there
 
-大家好，我是KeWang,目前是石家庄铁道大学，软件工程专业19级的一名学生。
+我是 **王柯 (KeWang)**，广州大学 研二 软件工程硕士。目前专注 **LLM Agent 架构**、**RAG 检索增强生成**与 **AI 应用工程**方向。
 
 <hr>
 
+### 🚀 Featured Project
+
 <div align="center">
-  
-  <div>
-    <a href="https://github.com/HACK-HTML">
-           <img height="140px" src="http://mms0.baidu.com/it/u=390470901,753711757&fm=253&app=138&f=JPEG&fmt=auto&q=75?w=500&h=500">
-    </a>
-    <br><br>
-    个人简历 
-  </div> 
-  
-  <br><br>
-  
-  <div>
-    <a href="https://www.cnblogs.com/blog-wangke/">
-      <img height="40px" src="https://www.cnblogs.com/images/logo.svg?v=R9M0WmLAIPVydmdzE2keuvnjl-bPR7_35oHqtiBzGsM">
-    </a>
-    <br><br>
-    博客园
-  </div>
-  
+
+### [个人财务分析 AI Agent](https://github.com/KeWang/finance_agent)
+
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![No Framework](https://img.shields.io/badge/Agent%20Framework-None-red)
+[![Test](https://github.com/KeWang/finance_agent/actions/workflows/test.yml/badge.svg)](https://github.com/KeWang/finance_agent/actions/workflows/test.yml)
+
+</div>
+
+**零 Agent 框架依赖** — 从零手写 ReAct 推理循环、Agentic RAG、LLM 自我反思与全链路可观测，~4,800 行生产级 Python 代码。
+
+- **ReAct Agent**：手写 Think → Act → Observe 循环，`asyncio.gather` 并发工具调用，双 LLM 客户端分离
+- **Agentic RAG**：Qdrant 向量召回 + Cross-Encoder 精排 + QueryRouter 查询分类 + RetrievalCritic 自动质控与改写重试
+- **自我反思**：双 Critic 架构（外部审查 + Self-Reflection），跨版本质量对比
+- **可观测性**：LangFuse 零开销条件追踪 + PII 脱敏（5 条正则规则）
+- **评估体系**：RAGAS 4 维指标（28 组 QA）+ LLM-as-Judge 三维盲评（10 个用例）
+- **工程实践**：55 条 pytest · FastAPI 异步服务 · Docker 一键部署 · Mem0 跨会话记忆
+
+<hr>
+
+### 🛠 Tech Stack
+
+**Languages:**
+
+&emsp;
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**AI / LLM:**
+
+&emsp;
+![Anthropic](https://img.shields.io/badge/Anthropic%20SDK-000000?style=flat-square)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4A90D9?style=flat-square)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
+![Mem0](https://img.shields.io/badge/Mem0-6C5CE7?style=flat-square)
+
+**Backend / DevOps:**
+
+&emsp;
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+
+**Observability / Testing:**
+
+&emsp;
+![LangFuse](https://img.shields.io/badge/LangFuse-000000?style=flat-square)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+
+<hr>
+
+### 💻 What I Do
+
+- **LLM Agent 工程**：手写 ReAct 推理循环，设计工具系统，实现 Agentic RAG 管道
+- **检索增强生成**：向量数据库 + 两阶段检索 + Cross-Encoder 精排 + 检索质量自动评估
+- **LLM 评估**：RAGAS 指标体系 + LLM-as-Judge 盲评 + A/B 对照实验设计
+- **后端工程**：FastAPI 异步服务化、Docker 容器化、CI/CD 流水线
+
+<hr>
+
+### 🎓 Education
+
+| 时间 | 学校 | 学位 |
+|------|------|------|
+| 2024 – 2027 | 广州大学 | 软件工程 硕士 |
+| 2019 – 2023 | 石家庄铁道大学 | 软件工程 学士 |
+
+<hr>
+
+### 🏆 Achievements
+
+- 蓝桥杯算法竞赛 省级二等奖
+- 中国软件杯 大学生软件竞赛
+- 大学生服务外包杯 创新创业大赛
+- 火焰杯软件测试 全国优秀奖
+- 东软杯程序设计大赛 二等奖
+
+<hr>
+
+### 🎈 GitHub Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HACK-HTML&show_icons=true&count_private=true&hide=prs&theme=default_repocard)
+
+<br>
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=HACK-HTML&layout=compact)](https://github.com/HACK-HTML)
+
 </div>
 
 <hr>
 
-### 📕学习情况
-
-  熟悉的语言: 
-
-&emsp;&emsp;
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c)
-![Python](https://img.shields.io/badge/-Python-pink?style=flat-square&logo=Python)
-![Java](https://img.shields.io/badge/-java-yellow?style=flat-square&logo=java)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-oringe?style=flat-square&logo=javascript)
-![PHP](https://img.shields.io/badge/php-0078D7?style=flat-square&logo=php&logoColor=white)
-![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=style=flat-square&logo=jquery&logoColor=white)
-
-  计划学习:
-
-&emsp;&emsp;
-![R](https://img.shields.io/badge/r-%23276DC3.svg?style=flat-square&logo=r&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
-![Nodejs](https://img.shields.io/badge/-Nodejs-c0ebd?style=flat-square&logo=Node.js)
-![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=style=flat-square&logo=Qt&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-FCC624?style=flat-square&logo=docker)
-![Shell Script](https://img.shields.io/badge/shell_script-%4285F4.svg?style=style=flat-square&logo=gnu-bash&logoColor=white)
-
-  常用的工具:
-
-&emsp;&emsp; 
-![Visual Studio](https://img.shields.io/badge/-Visual%20Studio-007ACC?style=flat-square&logo=Visual%20Studio&logoColor=fff)
-![Eclipse](https://img.shields.io/badge/Eclipse-blue?style=flat-square&logo=eclipse&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-yellow?style=flat-square&logo=pycharm&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-0078D7?style=flat-square&logo=androidstudio&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-FCC624?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-pink?style=flat-square&logo=github)
-
-<hr>
-
-### 🎭社会活动情况
-
-大三第一学期假期在石家庄电信分公司实习
-
-<hr>
-
-### 🚛专业实践情况
-
-1. 中国软件杯
-2. 大学生服务外包杯等大学生软件竞赛。
-3. 火焰杯软件测试全国优秀奖
-4. 东软杯程序设计大赛二等奖
-5. 蓝桥杯算法竞赛省级二等奖
-
-从比赛中收获颇丰，喜欢数学算法。
-
-
-<hr>
-
-### 💻专业技能
-
-掌握前后端开发技术(HTML5+CSS3+JavaScript/ajax+Servlet+Spring)
-
-掌握数据库操作(mysql、SqlServer...)
-
-熟悉深度学习框架(tensorflow，TEXTCNN)
-
-熟悉大数据采集、处理、分析、可视化展示等工程(python爬虫、hive、Kettle、SQL、echarts...)
-
-了解分布式机制(hadoop、hbase...)
-
-### 📃博客
-
-我的博客
-
-
-<a href="https://www.cnblogs.com/blog-wangke/p/14861627.html">了解双十一背后的框架</a><br>
-
-<a href="android通过url下载文件">android通过url下载文件</a><br>
-
-
-
-### 🎈github基本情况
-
 <div align="center">
-  
-  ![XR's GitHub Stats](https://github-readme-stats.vercel.app/api?username=HACK-HTML&show_icons=true&count_private=true&hide=prs&theme=default_repocard)
-
-  <br><br>
-  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra)](https://github.com/anuraghazra/github-readme-stats)
-
-  <br><br>
-  
+  <sub>Let's connect — feel free to reach out or open an issue 👋</sub>
 </div>
-
-<hr>
-
-
-
