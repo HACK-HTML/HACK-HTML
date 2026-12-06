@@ -18,16 +18,16 @@ I co-developed CSP-RSB, a recurrent Transformer that uses relational attention b
 
 <hr>
 
-### 🚀 Featured Project
+### 🚀 Featured Projects
 
 <div align="center">
 
-### [个人财务分析 AI Agent](https://github.com/KeWang/finance_agent)
+#### [Personal Finance Analysis Agent · 个人财务分析 AI Agent](https://github.com/HACK-HTML/-finance_agent)
 
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 ![No Framework](https://img.shields.io/badge/Agent%20Framework-None-red)
-[![Test](https://github.com/KeWang/finance_agent/actions/workflows/test.yml/badge.svg)](https://github.com/KeWang/finance_agent/actions/workflows/test.yml)
+[![Test](https://github.com/HACK-HTML/-finance_agent/actions/workflows/test.yml/badge.svg)](https://github.com/HACK-HTML/-finance_agent/actions/workflows/test.yml)
 
 </div>
 
@@ -39,6 +39,14 @@ I co-developed CSP-RSB, a recurrent Transformer that uses relational attention b
 - **可观测性**：LangFuse 零开销条件追踪 + PII 脱敏（5 条正则规则）
 - **评估体系**：RAGAS 4 维指标（28 组 QA）+ LLM-as-Judge 三维盲评（10 个用例）
 - **工程实践**：55 条 pytest · FastAPI 异步服务 · Docker 一键部署 · Mem0 跨会话记忆
+
+#### KNS — Industrial Analytics Assistant
+
+Contributed to an LLM assistant that turns natural-language questions into validated workflows for time-series analysis and knowledge retrieval. Supported Docker-isolated file analysis and report generation.
+
+#### AICMS — Regulatory Document Analysis
+
+Contributed to a clause alignment pipeline that identifies edits, splits, and merges across versions of regulatory documents. Supported a Q&A workflow that cites source clauses and abstains when the evidence is insufficient.
 
 <hr>
 
