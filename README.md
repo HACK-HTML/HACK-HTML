@@ -1,6 +1,18 @@
-### 👋 Hey there
+### 👋 Hi, I’m Ke Wang
 
-我是 **王柯 (KeWang)**，广州大学 研二 软件工程硕士。目前专注 **LLM Agent 架构**、**RAG 检索增强生成**与 **AI 应用工程**方向。
+I’m a master’s student in software engineering at Guangzhou University. I study neural reasoning for constraint satisfaction and build LLM agents that use retrieval and tools.
+
+<hr>
+
+### Research at NeurIPS 2026
+
+**Data-Efficient Learning for Constraint Satisfaction Problems via Relational Biases and Hard Axiom Clamping**
+
+Second author · NeurIPS 2026 main-track poster
+
+I co-developed CSP-RSB, a recurrent Transformer that uses relational attention biases and hard axiom clamping for data-efficient constraint solving. CSP-RSB achieved 99.94% exact board accuracy on the RRN Sudoku test set.
+
+[View the NeurIPS Sydney poster page](https://neurips.cc/virtual/2026/loc/sydney/poster/150335) · [Read the paper on OpenReview](https://openreview.net/forum?id=ism9H7dCPG)
 
 <hr>
 
