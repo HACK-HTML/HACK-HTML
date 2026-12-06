@@ -12,7 +12,9 @@ Second author · NeurIPS 2026 main-track poster
 
 I co-developed CSP-RSB, a recurrent Transformer that uses relational attention biases and hard axiom clamping for data-efficient constraint solving. CSP-RSB achieved 99.94% exact board accuracy on the RRN Sudoku test set.
 
-[View the NeurIPS Sydney poster page](https://neurips.cc/virtual/2026/loc/sydney/poster/150335) · [Read the paper on OpenReview](https://openreview.net/forum?id=ism9H7dCPG)
+[Poster PDF](assets/neurips-2026/CSP_RSB_NeurIPS2026_Sydney_Print.pdf) · [NeurIPS Sydney poster page](https://neurips.cc/virtual/2026/loc/sydney/poster/150335) · [OpenReview paper](https://openreview.net/forum?id=ism9H7dCPG)
+
+[![CSP-RSB research poster for NeurIPS 2026 in Sydney](assets/neurips-2026/CSP_RSB_NeurIPS2026_Sydney_Preview.png)](assets/neurips-2026/CSP_RSB_NeurIPS2026_Sydney_Print.pdf)
 
 <hr>
 
